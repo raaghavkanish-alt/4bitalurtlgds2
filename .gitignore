@@ -1,0 +1,7 @@
+*.log
+*.lib
+*.lef
+*.tlef
+*.guide
+*.rpt
+*.vcd
